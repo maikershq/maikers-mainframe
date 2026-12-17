@@ -4,9 +4,33 @@
     "bigint-buffer": "npm:bigint-buffer-fixed@^1.1.5"
   },
   "resolutions": {
-    "form-data": "4.0.4",
+    "form-data": "4.0.6",
     "bigint-buffer": "npm:bigint-buffer-fixed@^1.1.5",
-    "**/bigint-buffer": "npm:bigint-buffer-fixed@^1.1.5"
+    "**/bigint-buffer": "npm:bigint-buffer-fixed@^1.1.5",
+    "axios": "1.20.0",
+    "tar": "8.0.2",
+    "brace-expansion": "2.1.7",
+    "toml": "5.0.1",
+    "ip-address": "10.7.4",
+    "ws": "8.23.3",
+    "js-yaml": "4.3.2",
+    "minimatch": "5.1.8",
+    "serialize-javascript": "7.1.3",
+    "stream-json": "3.7.0",
+    "lodash": "4.18.0",
+    "bn.js": "5.2.3",
+    "semver": "7.8.6",
+    "glob": "14.0.6",
+    "pbkdf2": "3.1.7",
+    "csv-parse": "7.0.2",
+    "nanoid": "3.3.18",
+    "tmp": "0.2.7",
+    "uuid": "11.1.1",
+    "@tootallnate/once": "2.0.1",
+    "follow-redirects": "1.16.2",
+    "picomatch": "2.3.2",
+    "**/mocha/diff": "5.2.2",
+    "**/ts-node/diff": "4.0.4"
   },
   "scripts": {
     "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
@@ -42,7 +66,7 @@
     "@solana/web3.js": "^1.95.7",
     "bs58": "^6.0.0",
     "fastestsmallesttextencoderdecoder": "^1.0.22",
-    "ws": "^8.18.0"
+    "ws": "8.23.3"
   },
   "devDependencies": {
     "@types/bn.js": "^5.1.0",
