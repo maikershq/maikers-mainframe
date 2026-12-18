@@ -5,6 +5,7 @@ use crate::state::AgentStatus;
 use anchor_lang::prelude::*;
 
 pub fn activate_agent(ctx: Context<ActivateAgent>, agent_nft: Pubkey) -> Result<()> {
+    let agent_key = ctx.accounts.agent_account.key();
     let agent_account = &mut ctx.accounts.agent_account;
     let clock = Clock::get()?;
 
@@ -18,7 +19,7 @@ pub fn activate_agent(ctx: Context<ActivateAgent>, agent_nft: Pubkey) -> Result<
     agent_account.updated_at = clock.unix_timestamp;
 
     emit!(AgentActivated {
-        agent_account: ctx.accounts.agent_account.key(),
+        agent_account: agent_key,
         nft_mint: agent_account.nft_mint,
         agent_nft,
         owner: agent_account.owner,
