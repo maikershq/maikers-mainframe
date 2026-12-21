@@ -12,6 +12,9 @@ env:
   SOLANA_VERSION: '3.0.8'
   ANCHOR_VERSION: '0.31.1'
 
+permissions:
+  contents: read
+
 jobs:
   rust-checks:
     name: Rust Lint & Security

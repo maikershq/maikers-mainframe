@@ -13,6 +13,11 @@ env:
   ANCHOR_VERSION: "0.31.1"
   RUST_VERSION: "1.88.0"
 
+permissions:
+  contents: write
+  packages: read
+  pull-requests: write
+
 jobs:
   verified-build:
     name: Verified Build
