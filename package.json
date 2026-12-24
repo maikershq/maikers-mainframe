@@ -30,7 +30,8 @@
     "follow-redirects": "1.16.2",
     "picomatch": "2.3.2",
     "**/mocha/diff": "5.2.2",
-    "**/ts-node/diff": "4.0.4"
+    "**/ts-node/diff": "4.0.4",
+    "http-cache-semantics": "^4.3.0"
   },
   "scripts": {
     "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
