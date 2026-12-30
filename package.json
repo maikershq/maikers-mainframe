@@ -8,7 +8,7 @@
     "bigint-buffer": "npm:bigint-buffer-fixed@^1.1.5",
     "**/bigint-buffer": "npm:bigint-buffer-fixed@^1.1.5",
     "axios": "^1.22.0",
-    "tar": "8.1.12",
+    "tar": "8.2.3",
     "brace-expansion": "2.1.7",
     "toml": "5.0.1",
     "ip-address": "10.7.4",
