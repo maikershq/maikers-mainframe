@@ -12,15 +12,15 @@
     "brace-expansion": "2.1.7",
     "toml": "5.0.1",
     "ip-address": "10.7.4",
-    "ws": "8.23.3",
-    "js-yaml": "4.3.2",
+    "ws": "8.23.4",
+    "js-yaml": "4.3.3",
     "minimatch": "5.1.8",
     "serialize-javascript": "7.1.3",
     "stream-json": "3.7.0",
     "lodash": "4.18.0",
     "bn.js": "5.2.3",
     "semver": "7.8.6",
-    "glob": "14.0.6",
+    "glob": "15.0.14",
     "pbkdf2": "3.1.7",
     "csv-parse": "7.0.2",
     "nanoid": "3.3.18",
@@ -67,7 +67,7 @@
     "@solana/web3.js": "^1.95.7",
     "bs58": "^6.0.0",
     "fastestsmallesttextencoderdecoder": "^1.0.22",
-    "ws": "8.23.3"
+    "ws": "8.23.4"
   },
   "devDependencies": {
     "@types/bn.js": "^5.1.0",
